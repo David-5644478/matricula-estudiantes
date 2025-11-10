@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro de Estudiantes</title>
+  <link rel="stylesheet" href="matricula.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Registro de Estudiantes</h1>
+
+    <form id="registroForm" class="card">
+      <div class="field">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Ingrese el nombre del estudiante">
+      </div>
+
+      <div class="field">
+        <label for="id">Cédula del estudiante</label>
+        <input type="text" id="id" placeholder="Ingrese el número de cédula">
+      </div>
+
+      <div class="field">
+        <label for="encargado">Encargado</label>
+        <input type="text" id="encargado" placeholder="Ingrese el nombre del encargado">
+      </div>
+
+      <div class="field">
+        <label for="telefono">Teléfono</label>
+        <input type="text" id="telefono" placeholder="Ingrese el número de teléfono" maxlength="8">
+      </div>
+
+      <div class="field">
+        <label for="fechaNacimiento">Fecha de nacimiento</label>
+        <input type="date" id="fechaNacimiento">
+      </div>
+
+      <div class="field">
+        <label for="grado">Grado</label>
+        <input type="text" id="grado" placeholder="Ingrese el grado del estudiante">
+      </div>
+
+      <div class="actions">
+        <button type="submit">Registrar</button>
+        <button type="button" id="limpiarTabla" class="danger">Limpiar tabla</button>
+      </div>
+
+      <div id="mensajeError" class="error"></div>
+    </form>
+
+    <table id="tablaEstudiantes" class="table">
+      <thead>
+        <tr>
+          <th>Matrícula</th>
+          <th>Nombre</th>
+          <th>ID</th>
+          <th>Encargado</th>
+          <th>Teléfono</th>
+          <th>Fecha de nacimiento</th>
+          <th>Grado</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="matricula.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio de sesión - Sistema de Matrícula</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <h1>Sistema de Matrícula</h1>
+    <h2>Iniciar Sesión</h2>
+
+    <form id="loginForm">
+      <div class="field">
+        <label for="usuario">Usuario</label>
+        <input type="text" id="usuario" placeholder="Ingrese su usuario">
+      </div>
+
+      <div class="field">
+        <label for="clave">Contraseña</label>
+        <input type="password" id="clave" placeholder="Ingrese su contraseña">
+      </div>
+
+      <button type="submit" class="btn-entrar">Entrar</button>
+      <p class="error" id="errorLogin"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+
+body {
+  background: linear-gradient(135deg, #0b1e44, #133c79);
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  color: #1c1c1c;
+}
+
+
+.container {
+  max-width: 950px;
+  width: 100%;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  border-top: 8px solid #f5b700;
+}
+
+
+h1 {
+  text-align: center;
+  color: #0b1e44;
+  margin-bottom: 25px;
+  font-size: 1.9rem;
+  letter-spacing: 1px;
+}
+
+
+.card {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.field label {
+  font-weight: 600;
+  color: #0b1e44;
+  display: block;
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.field input:focus {
+  border-color: #f5b700;
+  box-shadow: 0 0 6px rgba(245, 183, 0, 0.4);
+  outline: none;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+}
+
+
+button[type="submit"] {
+  background-color: #0b1e44;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(11, 30, 68, 0.3);
+}
+
+button[type="submit"]:hover {
+  background-color: #133c79;
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(11, 30, 68, 0.45);
+}
+
+
+button.danger {
+  background-color: #b91c1c;
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(185, 28, 28, 0.25);
+}
+
+button.danger:hover {
+  background-color: #e11d48;
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(185, 28, 28, 0.4);
+}
+
+
+.error {
+  color: #d00000;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+th {
+  background: #0b1e44;
+  color: #fff;
+  padding: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f9fc;
+}
+
+tr:hover {
+  background-color: #fff7da;
+  transition: background 0.3s ease;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 20px;
+  }
+
+  .container {
+    padding: 25px;
+  }
+
+  th, td {
+    font-size: 13px;
+  }
+}
